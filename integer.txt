@@ -1,0 +1,5 @@
+submission sha256 aa0d5d23d0b803b8cdad3b4be58918a557b89fdd1de4e03664da2660410571b0
+K 192 steps 800 order 10 defects 8800
+integer transcript sha256 8ae441595a78d72bc40f92a16d640968de0e511259d63e9b533a81f5f77a6295
+normalized terminal and defect upper numerators 46147208998382 34712289 denominator 9007199254740992
+rigorous M upper bound 0.005123373250

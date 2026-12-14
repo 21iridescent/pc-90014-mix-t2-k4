@@ -1,0 +1,25 @@
+[PASS] enstrophy = grid mean of (lap psi)^2  1934.812793420944
+[PASS] rejects wrong slab count  'slabs' must be a list of exactly 100 entries
+[PASS] rejects wrong array shape  slab 0: 'cos' must be a 9 x 9 array
+[PASS] rejects string entry  slab 0: 'cos' holds a non-number
+[PASS] rejects bool entry  slab 0: 'cos' holds a non-number
+[PASS] rejects missing sin  slab 0: must be an object with exactly the keys 'cos' and 's
+[PASS] rejects unknown key  unknown keys ['extra']
+[PASS] rejects comment too long  comment must be a string of at most 2000 characters
+[PASS] rejects comment not a string  comment must be a string of at most 2000 characters
+[PASS] rejects NaN  non-finite number NaN in JSON
+[PASS] accepts valid file with BOM  
+[PASS] pure diffusion: M = exp(-kappa T)  est 0.999000499833374 cert 0.999000499841370 exact 0.999000499833375
+[PASS] shear flow, kappa = 0: Bessel series  est 0.660303305357847 exact 0.660303305357847 cert-exact 3.35e-12
+[PASS] cos/sin at -k folded onto k  0.940439550904818 vs 0.940439550904818
+[PASS] mirror symmetry y -> -y  0.947793758526950 vs 0.947793758526950
+[PASS] enstrophy formula  E = 1/2
+[PASS] over-budget slab scaled to enstrophy <= 1 exactly  scale 0.49999999999999956
+[PASS] scaled slab = unit-budget slab  0.950698340428206 vs 0.950698340428206
+[PASS] certificate holds at high resolution  est 0.886790499570 cert 0.886790499585
+[PASS] under-resolution only raises M_cert  Nc=12: cert 0.89313282 est 0.88679051; Nc=96: 0.88679050
+[PASS] too long steps without refinement: useless bound  cert None
+[PASS] automatic refinement recovers a tight bound  refined 6 slabs, 42 steps; cert 0.8867905266, ref est 0.8867904996
+[PASS] pinned score rounds up to 8 decimals  [0.00864822, 0.00864821, 0.10000001, 0.33333334]
+[PASS] record cutoff = record * (1 - 1e-3) rounded down  0.00863959
+{"tests": 24, "failed": 0}

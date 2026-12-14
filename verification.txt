@@ -1,0 +1,21 @@
+==============================================================================
+PC-90014 (MIX-T2-K4) STANDALONE EXACT AUDIT & NEGATIVE-CONTROL SUITE
+==============================================================================
+[PASS] Exact dyadic & integer enstrophy audit: 100 slabs, 4000/4000 active modes, max E/(2Q^2) = 0.999999999944917 <= 1
+[PASS] submission/protocol.json SHA-256 = aa0d5d23d0b803b8cdad3b4be58918a557b89fdd1de4e03664da2660410571b0
+[PASS] Titov 128-bit integer continuum bound (K=192): M <= 0.005123373250 (exact 20493493/4000000000)
+[PASS] Unmodified check.py: M_pinned = 0.00512338, M_cert = 0.005123372574692163, slabs_rescaled = 0
+[PASS] Accepted #393 reference reproduced: M_pinned = 0.00663013 (criterion (a) cutoff = 0.00662349)
+[PASS] Official checker self-tests: 24/24 basic, 25/25 full
+[PASS] Improvement: -22.725799% vs #393, -27.171853% vs #347, -32.844329% vs #307 proposer
+
+--- Adversarial Negative Controls (5/5) ---
+[PASS] Neg 1 (enstrophy overflow rejected): Slab 0: enstrophy 453343983691854542400122 exceeds exact budget 151115727451828646838272
+[PASS] Neg 2 (non-dyadic entry rejected): JSON float vs Fraction exact round-trip mismatch
+[PASS] Neg 3 (lower-half mode rejected): Slab 0 (-1,0): non-zero lower-half entry
+[PASS] Neg 4 (tampered protocol SHA-256 rejected): Protocol SHA-256 mismatch in integer.txt
+[PASS] Neg 5 (tampered integer bound rejected): Reported integer continuum bound does not match exact ceiling
+
+==============================================================================
+ALL PC-90014 AUDITS AND 5/5 ADVERSARIAL NEGATIVE CONTROLS PASSED!
+==============================================================================
